@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:jogo-4691@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261009T003000Z
 DTEND:20261009T023000Z
@@ -24,7 +24,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nEstádio: Nubank Parq
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4692@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261011T203000Z
 DTEND:20261011T223000Z
@@ -36,7 +36,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nEstádio: Nubank Parq
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5250@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261015T003000Z
 DTEND:20261015T023000Z
@@ -48,7 +48,7 @@ DESCRIPTION:Competição: Libertadores 2026\nFase: Semifinal\nEstádio: Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4693@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261017T223000Z
 DTEND:20261018T003000Z
@@ -58,7 +58,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nTransmissão: Amazon
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5249@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261022T003000Z
 DTEND:20261022T023000Z
@@ -70,7 +70,7 @@ DESCRIPTION:Competição: Libertadores 2026\nFase: Semifinal\nEstádio: Nub
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4694@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261024T213000Z
 DTEND:20261024T233000Z
@@ -82,7 +82,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nEstádio: Arena Crefi
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4695@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261028T223000Z
 DTEND:20261029T003000Z
@@ -93,7 +93,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nEstádio: Vila Belmir
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5237@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261101T190000Z
 DTEND:20261101T210000Z
@@ -105,7 +105,7 @@ DESCRIPTION:Competição: Copa do Brasil\nFase: Semifinal\nEstádio: Nubank
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4696@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261105T223000Z
 DTEND:20261106T003000Z
@@ -117,7 +117,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nFase: 34ª rodada\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5236@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261108T200000Z
 DTEND:20261108T220000Z
@@ -129,7 +129,7 @@ DESCRIPTION:Competição: Copa do Brasil\nFase: Semifinal\nEstádio: São J
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4697@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261118T233000Z
 DTEND:20261119T013000Z
@@ -141,7 +141,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nFase: 35ª rodada\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4698@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261121T193000Z
 DTEND:20261121T213000Z
@@ -153,7 +153,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nFase: 36ª rodada\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4699@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261124T210000Z
 DTEND:20261124T230000Z
@@ -165,7 +165,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nFase: 37ª rodada\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5307@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261128T200000Z
 DTEND:20261128T220000Z
@@ -177,7 +177,7 @@ DESCRIPTION:Competição: Libertadores 2026\nFase: Final\nEstádio: Centen
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-4700@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261203T003000Z
 DTEND:20261203T023000Z
@@ -189,7 +189,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2026\nFase: 38ª rodada\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5317@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
@@ -201,7 +201,7 @@ DESCRIPTION:Competição: Copa do Brasil\nFase: Final\nEstádio: Mané Garr
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5369@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261209T170000Z
 DTEND:20261209T190000Z
@@ -213,7 +213,7 @@ DESCRIPTION:Competição: Copa Intercontinental da FIFA 2026\nEstádio: Jas
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5377@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20261212T230000Z
 DTEND:20261213T010000Z
@@ -225,7 +225,7 @@ DESCRIPTION:Competição: Copa Intercontinental da FIFA 2026\nEstádio: Jas
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5359@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -236,7 +236,7 @@ DESCRIPTION:Competição: Paulista\nFase: 1ª rodada\nHorário ainda não c
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5360@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -247,7 +247,7 @@ DESCRIPTION:Competição: Paulista\nFase: 2ª rodada\nHorário ainda não c
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5361@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -258,7 +258,7 @@ DESCRIPTION:Competição: Paulista\nFase: 3ª rodada\nHorário ainda não c
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5362@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -269,7 +269,7 @@ DESCRIPTION:Competição: Paulista\nFase: 4ª rodada\nHorário ainda não c
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5363@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -280,7 +280,7 @@ DESCRIPTION:Competição: Paulista\nFase: 5ª rodada\nHorário ainda não c
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5376@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -291,7 +291,7 @@ DESCRIPTION:Competição: Supercopa Rei 2027\nFase: Final\nHorário ainda n
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5380@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
@@ -303,7 +303,7 @@ DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 1ª rodada\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5364@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -313,8 +313,20 @@ DESCRIPTION:Competição: Paulista\nFase: 6ª rodada\nHorário ainda não c
  /calendario/
 END:VEVENT
 BEGIN:VEVENT
+UID:jogo-5381@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:⚽ Cruzeiro x Palmeiras [Brasileirão]
+LOCATION:Mineirão
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 2ª rodada\nEst
+ ádio: Mineirão\nHorário ainda não confirmado pela entidade organizador
+ a.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
 UID:jogo-5365@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -324,8 +336,20 @@ DESCRIPTION:Competição: Paulista\nFase: 7ª rodada\nHorário ainda não c
  /calendario/
 END:VEVENT
 BEGIN:VEVENT
+UID:jogo-5382@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:⚽ Palmeiras x Vasco da Gama [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 3ª rodada\nEst
+ ádio: Nubank Parque\nHorário ainda não confirmado pela entidade organiz
+ adora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
 UID:jogo-5366@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -335,8 +359,20 @@ DESCRIPTION:Competição: Paulista\nFase: 8ª rodada\nHorário ainda não c
  /calendario/
 END:VEVENT
 BEGIN:VEVENT
+UID:jogo-5383@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:⚽ Juventude x Palmeiras [Brasileirão]
+LOCATION:Alfredo Jaconi
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 4ª rodada\nEst
+ ádio: Alfredo Jaconi\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
 UID:jogo-5368@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20270219T003000Z
 DTEND:20270219T023000Z
@@ -347,7 +383,7 @@ DESCRIPTION:Competição: Recopa Sul-Americana 2027\nFase: Final\nEstádio:
 END:VEVENT
 BEGIN:VEVENT
 UID:jogo-5367@calendario-palmeiras.github.io
-DTSTAMP:20261221T162725Z
+DTSTAMP:20261221T191421Z
 SEQUENCE:0
 DTSTART:20270226T003000Z
 DTEND:20270226T023000Z
@@ -355,5 +391,411 @@ SUMMARY:⚽ Palmeiras x Boca Juniors-ARG [Sul-Americana]
 LOCATION:Nubank Parque
 DESCRIPTION:Competição: Recopa Sul-Americana 2027\nFase: Final\nEstádio:
   Nubank Parque\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5384@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:⚽ Palmeiras x Mirassol [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 5ª rodada\nEst
+ ádio: Nubank Parque\nHorário ainda não confirmado pela entidade organiz
+ adora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5385@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:⚽ Santos x Palmeiras [Brasileirão]
+LOCATION:Vila Belmiro
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 6ª rodada\nEst
+ ádio: Vila Belmiro\nHorário ainda não confirmado pela entidade organiza
+ dora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5386@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:⚽ Palmeiras x Flamengo [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 7ª rodada\nEst
+ ádio: Nubank Parque\nHorário ainda não confirmado pela entidade organiz
+ adora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5387@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:⚽ Vila Nova x Palmeiras [Brasileirão]
+LOCATION:Onésio Brasileiro Alvarenga
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 8ª rodada\nEst
+ ádio: Onésio Brasileiro Alvarenga\nHorário ainda não confirmado pela e
+ ntidade organizadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5388@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:⚽ Palmeiras x Athletico-PR [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 9ª rodada\nEst
+ ádio: Nubank Parque\nHorário ainda não confirmado pela entidade organiz
+ adora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5389@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:⚽ Palmeiras x Corinthians [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 10ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5390@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:⚽ Novorizontino x Palmeiras [Brasileirão]
+LOCATION:Jorge Ismael de Biasi
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 11ª rodada\nEs
+ tádio: Jorge Ismael de Biasi\nHorário ainda não confirmado pela entidad
+ e organizadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5391@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:⚽ Vitória x Palmeiras [Brasileirão]
+LOCATION:Barradão
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 12ª rodada\nEs
+ tádio: Barradão\nHorário ainda não confirmado pela entidade organizado
+ ra.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5392@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:⚽ Palmeiras x Atlético-MG [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 13ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5393@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:⚽ Red Bull Bragantino x Palmeiras [Brasileirão]
+LOCATION:Cícero de Souza Marques
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 14ª rodada\nEs
+ tádio: Cícero de Souza Marques\nHorário ainda não confirmado pela enti
+ dade organizadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5394@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:⚽ Palmeiras x São Paulo [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 15ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5395@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:⚽ Fluminense x Palmeiras [Brasileirão]
+LOCATION:Maracanã
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 16ª rodada\nEs
+ tádio: Maracanã\nHorário ainda não confirmado pela entidade organizado
+ ra.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5396@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:⚽ Palmeiras x Grêmio [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 17ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5397@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:⚽ Coritiba x Palmeiras [Brasileirão]
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 18ª rodada\nHo
+ rário ainda não confirmado pela entidade organizadora.\nFonte: https://w
+ ww.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5398@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:⚽ Palmeiras x Bahia [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 19ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5399@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:⚽ Fortaleza x Palmeiras [Brasileirão]
+LOCATION:Castelão
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 20ª rodada\nEs
+ tádio: Castelão\nHorário ainda não confirmado pela entidade organizado
+ ra.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5400@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:⚽ Palmeiras x Cruzeiro [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 21ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5401@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:⚽ Vasco da Gama x Palmeiras [Brasileirão]
+LOCATION:São Januário
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 22ª rodada\nEs
+ tádio: São Januário\nHorário ainda não confirmado pela entidade organ
+ izadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5402@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:⚽ Palmeiras x Juventude [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 23ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5403@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:⚽ Mirassol x Palmeiras [Brasileirão]
+LOCATION:Estádio Campos Maia
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 24ª rodada\nEs
+ tádio: Estádio Campos Maia\nHorário ainda não confirmado pela entidade
+  organizadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5404@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:⚽ Palmeiras x Santos [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 25ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5405@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:⚽ Flamengo x Palmeiras [Brasileirão]
+LOCATION:Maracanã
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 26ª rodada\nEs
+ tádio: Maracanã\nHorário ainda não confirmado pela entidade organizado
+ ra.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5406@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:⚽ Palmeiras x Vila Nova [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 27ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5407@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:⚽ Athletico-PR x Palmeiras [Brasileirão]
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 28ª rodada\nHo
+ rário ainda não confirmado pela entidade organizadora.\nFonte: https://w
+ ww.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5408@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:⚽ Corinthians x Palmeiras [Brasileirão]
+LOCATION:Neo Química Arena
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 29ª rodada\nEs
+ tádio: Neo Química Arena\nHorário ainda não confirmado pela entidade o
+ rganizadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5409@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:⚽ Palmeiras x Novorizontino [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 30ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5410@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:⚽ Palmeiras x Vitória [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 31ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5411@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:⚽ Atlético-MG x Palmeiras [Brasileirão]
+LOCATION:Arena MRV
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 32ª rodada\nEs
+ tádio: Arena MRV\nHorário ainda não confirmado pela entidade organizado
+ ra.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5412@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:⚽ Palmeiras x Red Bull Bragantino [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 33ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5413@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:⚽ São Paulo x Palmeiras [Brasileirão]
+LOCATION:Morumbis
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 34ª rodada\nEs
+ tádio: Morumbis\nHorário ainda não confirmado pela entidade organizador
+ a.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5414@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:⚽ Palmeiras x Fluminense [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 35ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5415@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:⚽ Grêmio x Palmeiras [Brasileirão]
+LOCATION:Arena do Grêmio
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 36ª rodada\nEs
+ tádio: Arena do Grêmio\nHorário ainda não confirmado pela entidade org
+ anizadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5416@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:⚽ Palmeiras x Coritiba [Brasileirão]
+LOCATION:Nubank Parque
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 37ª rodada\nEs
+ tádio: Nubank Parque\nHorário ainda não confirmado pela entidade organi
+ zadora.\nFonte: https://www.palmeiras.com.br/calendario/
+END:VEVENT
+BEGIN:VEVENT
+UID:jogo-5417@calendario-palmeiras.github.io
+DTSTAMP:20261221T191421Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:⚽ Bahia x Palmeiras [Brasileirão]
+LOCATION:Arena Fonte Nova
+DESCRIPTION:Competição: Brasileirão Série A 2027\nFase: 38ª rodada\nEs
+ tádio: Arena Fonte Nova\nHorário ainda não confirmado pela entidade org
+ anizadora.\nFonte: https://www.palmeiras.com.br/calendario/
 END:VEVENT
 END:VCALENDAR
